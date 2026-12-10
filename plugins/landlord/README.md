@@ -6,7 +6,7 @@ handled quickly and on the record, and everyday tenant messages written
 under the Renters' Rights Act rules that started on 1 May 2026.**
 
 These aren't one-line prompts. Each skill encodes how a careful landlord
-does the job: the date rules for Form 4A, the repairing duties on gov.uk,
+does the job: the date rules for Form 4A, the repairing duties on GOV UK,
 the 28-day pet reply, 24 hours' written notice for access, and a quality
 checklist the assistant runs before it answers. It never invents dates,
 rents or legal deadlines.
@@ -25,7 +25,7 @@ Claude picks the right skill and asks for anything it needs.
 ## Good to know
 
 - England only for the tenancy rules. Wales, Scotland and Northern Ireland have different laws, and the skills say so.
-- It drafts and you decide. It isn't legal advice: check the current forms and guidance on gov.uk before you serve
+- It drafts and you decide. It isn't legal advice: check the current forms and guidance on GOV UK before you serve
   anything, and get advice for disputes or possession.
 
 ## What it runs and what it sends
@@ -33,10 +33,9 @@ Claude picks the right skill and asks for anything it needs.
 Nothing. The plugin is instructions only: Markdown skills with no MCP servers, hooks, scripts or
 network calls. It collects, stores and sends no data. What you type is handled by Claude as usual.
 
-## Links
+## Help and more
 
-- Website and guides: https://polytheseus.com/landlord-skills/
-- Source and other AI tools (ChatGPT, Gemini, Codex, Cursor and more): https://github.com/polytheseus/landlord-skills
-- Help or a bug: https://github.com/polytheseus/landlord-skills/issues or support@polytheseus.com
+The website, source code, help and privacy links are on this plugin's directory listing.
+Versions for other AI tools are in the same source repository.
 
 Made by polytheseus. MIT licence.

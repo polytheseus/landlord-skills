@@ -13,7 +13,7 @@ figure above market rent can be cut by the tribunal.
 
 This skill plans the increase, checks the dates, and drafts the words. The
 landlord fills in and serves the official form. It isn't legal advice:
-check the current form and guidance on gov.uk before serving.
+check the current form and guidance on GOV UK before serving.
 
 **Scope:** England only. Wales (Renting Homes), Scotland (private
 residential tenancies) and Northern Ireland have different rules: say so and
@@ -96,7 +96,7 @@ Help the landlord:
 
 ## Step 4: Form 4A, question by question
 
-Point the landlord to the current Form 4A on gov.uk ("assured tenancy
+Point the landlord to the current Form 4A on GOV UK ("assured tenancy
 forms"). Don't reproduce or reword the form: a changed form may not be
 valid. Help them fill it:
 
@@ -117,7 +117,7 @@ valid. Help them fill it:
 
 Draft two pieces:
 
-1. **A conversation first** (gov.uk suggests talking before serving): a short
+1. **A conversation first** (GOV UK suggests talking before serving): a short
    message or phone script. Thank them, say what's coming and why, give the figure
    and date, invite questions. Use the landlord's own reason (costs, market
    rents, works done). If they gave none, write `[your reason]`: never make one
@@ -140,7 +140,7 @@ refusing will end the tenancy.
 4. **Talk-first message** and **covering letter**.
 5. **Diary**: serve by, keep proof, start date, earliest next increase (52
    weeks after the new rent starts).
-6. **Check before you serve**: the current form version on gov.uk, the
+6. **Check before you serve**: the current form version on GOV UK, the
    agreement's service clause, and that the facts are right.
 
 ## Quality checklist (run silently before answering)
@@ -153,4 +153,4 @@ refusing will end the tenancy.
 - [ ] No invented comparables, dates, figures or reasons for the rise.
 - [ ] The letter accompanies Form 4A and never replaces or rewords it.
 - [ ] No threats, pressure or hints about ending the tenancy.
-- [ ] "Not legal advice; check gov.uk" said once, briefly.
+- [ ] "Not legal advice; check GOV UK" said once, briefly.

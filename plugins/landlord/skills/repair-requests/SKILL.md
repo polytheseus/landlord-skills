@@ -60,7 +60,7 @@ Monoxide Alarm (England) Regulations 2015, as amended 2022).
 
 ## Step 4: Whose job is it?
 
-**The landlord is always responsible for** (gov.uk, private renting:
+**The landlord is always responsible for** (GOV UK, private renting:
 repairs; Landlord and Tenant Act 1985 s11):
 
 - the structure and exterior (roof, walls, windows, external doors,
@@ -114,7 +114,7 @@ deadlines already applied.
 
 The landlord or contractor needs the tenant's agreement to come in. Give
 **at least 24 hours' notice in writing** and visit at a reasonable time of
-day, unless it's an emergency (gov.uk; Landlord and Tenant Act 1985
+day, unless it's an emergency (GOV UK; Landlord and Tenant Act 1985
 s11(6)). Never let yourself in uninvited for a routine job. If the tenant
 keeps refusing access for a repair, write it down each time and get advice.
 
@@ -149,7 +149,7 @@ Draft:
 - [ ] Any gas, fire, electrical or flooding risk gets the safety instruction
       first.
 - [ ] Urgency reflects who lives there (vulnerable occupants raise it).
-- [ ] Landlord duties match the gov.uk list; grey areas say "check the
+- [ ] Landlord duties match the GOV UK list; grey areas say "check the
       agreement" and never leave a household without heat or water.
 - [ ] Damp and mould: causes on the landlord's side checked before any
       lifestyle advice.

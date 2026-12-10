@@ -12,7 +12,7 @@ sent on time keeps good tenants and keeps a paper trail.
 
 This skill drafts the message and flags any rule or deadline. The landlord
 checks and sends it. It isn't legal advice: tell the landlord to check
-gov.uk ("assured periodic tenancies: a guide for landlords") when a
+GOV UK ("assured periodic tenancies: a guide for landlords") when a
 deadline or legal right is involved.
 
 **Scope:** private assured periodic tenancies in England. Wales, Scotland
@@ -62,7 +62,7 @@ Ask at most three questions. If told "just draft it", mark gaps like
   end earlier. With joint tenants, one can usually end the tenancy for all;
   a shorter notice needs everyone's agreement.
 - If the tenancy started before 1 May 2026, the notice clause in the old
-  agreement may still apply: flag it and suggest checking the gov.uk guide.
+  agreement may still apply: flag it and suggest checking the GOV UK guide.
 - Reply: acknowledge, confirm the end date, rent due to then, check-out
   arrangements, viewings (with notice and consent), forwarding address,
   deposit return process.
@@ -131,7 +131,7 @@ Ask at most three questions. If told "just draft it", mark gaps like
 2. **Rules and deadlines** that apply, with dates worked out (for example the
    28-day pet reply date, or the correct last day of the tenancy).
 3. **Diary entries** to set.
-4. **Check before you send**: facts to confirm, and where to check on gov.uk.
+4. **Check before you send**: facts to confirm, and where to check on GOV UK.
 
 ## Quality checklist (run silently before answering)
 
