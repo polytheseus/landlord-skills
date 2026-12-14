@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "polytheseus-landlord-skills",
   "displayName": "Polytheseus Landlord Skills",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Rent increases with the right Section 13 dates and a covering letter, tenant repair reports triaged with replies, access notices and a repair log, and everyday tenant messages (pet requests, notice to leave, late rent) under England's 2026 Renters' Rights Act rules.",
   "logo": "plugins/landlord/.claude-plugin/icon.png",
   "suggestedPrompts": [
